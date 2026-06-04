@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Information | Zonix</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        .info-container {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            min-height: 50vh;
+        }
+        .info-title {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: #0a0e27;
+            border-bottom: 2px solid #f2f2f2;
+            padding-bottom: 10px;
+        }
+        .info-content {
+            line-height: 1.6;
+            color: #444;
+            font-size: 1.1rem;
+        }
+        .info-content h3 {
+            margin-top: 25px;
+            color: #0a0e27;
+        }
+        .info-content p {
+            margin-bottom: 15px;
+        }
+        .info-content ul {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Navigation -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="navbar-logo">
+                <a href="../" class="logo-text">ZONIX</a>
+            </div>
+            
+            <div class="navbar-deliver">
+                <span class="deliver-to">Deliver to</span>
+                <span class="deliver-location">India</span>
+            </div>
+
+            <div class="navbar-search">
+                <select class="search-category">
+                    <option>All</option>
+                </select>
+                <input type="text" class="search-input" placeholder="Search Zonix">
+                <button class="search-btn" aria-label="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#000" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+            </div>
+
+            <div class="navbar-icons">
+                <a href="../login/" class="nav-link-custom">
+                    <span class="nav-small">Hello, sign in</span>
+                    <span class="nav-bold">Account & Lists</span>
+                </a>
+                
+                <a href="../shop/" class="nav-link-custom">
+                    <span class="nav-small">Returns</span>
+                    <span class="nav-bold">& Orders</span>
+                </a>
+
+                <a href="../cart/" class="nav-link-custom cart-link">
+                    <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="nav-bold cart-text">Cart</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+    <div class="sub-navbar">
+        <a href="../" class="sub-nav-link">All</a>
+        <a href="../shop/" class="sub-nav-link">Shop</a>
+        <a href="../about/" class="sub-nav-link">About Zonix</a>
+        <a href="../contact/" class="sub-nav-link">Customer Service</a>
+    </div>
+
+    <!-- Main Content Area -->
+    <main class="info-container">
+        <h1 class="info-title" id="infoTitle">Loading...</h1>
+        <div class="info-content" id="infoContent">
+            <p>Please wait while we load the content.</p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="../shop/">Shop All</a></li>
+                    <li><a href="../about/">About ZONIX</a></li>
+                    <li><a href="?page=collections">Collections</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="?page=help">Help Center</a></li>
+                    <li><a href="../contact/">Contact Us</a></li>
+                    <li><a href="?page=shipping">Shipping Info</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="?page=privacy">Privacy Policy</a></li>
+                    <li><a href="?page=terms">Terms of Service</a></li>
+                    <li><a href="?page=returns">Returns</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ZONIX. The Marketplace, Redefined.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script type="module" src="../js/main.js"></script>
+</body>
+</html>
