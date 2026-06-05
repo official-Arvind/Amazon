@@ -20,7 +20,7 @@ import { getFirestore, enableIndexedDbPersistence } from 'https://www.gstatic.co
 
 const firebaseConfig = {
   apiKey: "REDACTED_SECRET",
-  authDomain: "official-arvind.github.io",
+  authDomain: "REDACTED_SECRET",
   projectId: "REDACTED_SECRET",
   storageBucket: "REDACTED_SECRET",
   messagingSenderId: "REDACTED_SECRET",
